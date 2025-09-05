@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo Real de Custo de Vida</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Jogo Real de Custo de Vida</h1>
+
+  <form id="formulario">
+    <label for="cidade">Cidade:</label>
+    <select id="cidade">
+      <option value="sp">São Paulo</option>
+      <option value="rj">Rio de Janeiro</option>
+      <option value="bh">Belo Horizonte</option>
+    </select>
+
+    <label for="salario">Salário líquido mensal (R$):</label>
+    <input type="number" id="salario" required>
+
+    <label for="filhos">Número de filhos:</label>
+    <input type="number" id="filhos" value="0">
+
+    <label for="transporte">Usa carro próprio?</label>
+    <select id="transporte">
+      <option value="sim">Sim</option>
+      <option value="nao">Não</option>
+    </select>
+
+    <button type="submit">Simular Custo de Vida</button>
+  </form>
+
+  <div class="resultado" id="resultad
